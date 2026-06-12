@@ -1,0 +1,51 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA classx
+
+
+NOTE: Read 19 rows from sashelp.class.
+NOTE: Wrote classx (19 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Unrecognized statement 'Ident("xattr")' in PROC DATASETS MODIFY, ignoring.
+NOTE: Unrecognized statement 'Ident("add")' in PROC DATASETS MODIFY, ignoring.
+NOTE: Unrecognized statement 'Var' in PROC DATASETS MODIFY, ignoring.
+NOTE: Unrecognized statement 'Ident("weight_kg")' in PROC DATASETS MODIFY, ignoring.
+NOTE: Unrecognized statement 'LParen' in PROC DATASETS MODIFY, ignoring.
+NOTE: Unrecognized statement 'Ident("formula")' in PROC DATASETS MODIFY, ignoring.
+NOTE: Unrecognized statement 'Eq' in PROC DATASETS MODIFY, ignoring.
+NOTE: Unrecognized statement 'StringLit("weight_kg = weight*0.454")' in PROC DATASETS MODIFY, ignoring.
+NOTE: Unrecognized statement 'RParen' in PROC DATASETS MODIFY, ignoring.
+NOTE: Unrecognized statement 'Semi' in PROC DATASETS MODIFY, ignoring.
+NOTE: PROC DATASETS library=WORK
+
+NOTE: 
+                       Directory
+
+       Libref             WORK
+       Engine             AVRO
+       Physical Name      /tmp/work/work/5ccde7c5-6eb4-4070-bbf3-6fa45546cb55
+
+       #    Name                             Member Type
+       ----------------------------------------------------
+       1    CLASSX                           DATA
+
+NOTE: DATA classx_long
+
+
+NOTE: Read 19 rows from classx.
+NOTE: Wrote classx_long (38 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to classx.
+NOTE: PROC PRINT data=classx
+
+NOTE: PROC PRINT completed: 19 observations printed, 7 variables
+NOTE: Option TITLE changed to classx_long (first events).
+NOTE: PROC PRINT data=classx_long
+
+NOTE: PROC PRINT completed: 38 observations printed, 4 variables

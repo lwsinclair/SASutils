@@ -1,0 +1,16 @@
+{
+  "_captured_at": "2026-06-12T22:44:00Z",
+  "_captured_run_id": "r_019ebe017edc7d0380434f4d16d3ced7",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote classx (19 rows, 7 columns).",
+    "NOTE: Wrote classx_long (38 rows, 4 columns).",
+    "NOTE: Wrote lib_vtable (2 rows, 7 columns).",
+    "NOTE: Wrote lib_vcolumn (54 rows, 11 columns).",
+    "NOTE: PROC PRINT completed: 2 observations printed, 7 variables",
+    "NOTE: PROC PRINT completed: 54 observations printed, 11 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

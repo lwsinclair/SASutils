@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-06-12T23:00:00Z",
+  "_captured_run_id": "r_019ebe1164fe7f00beabcadd13298c51",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote one (112 rows, 14 columns).",
+    "NOTE: Wrote nickel_tmp (20 rows, 7 columns).",
+    "NOTE: PROC PRINT completed: 20 observations printed, 7 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

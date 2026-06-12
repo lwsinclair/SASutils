@@ -1,0 +1,10 @@
+{
+  "bundle": "t006_phreg_riskset_nickel",
+  "source_file": "102-nickel.sas",
+  "source_blob_sha": "d5c633026f6b9c08cc0ac81df5a4da9430f80567",
+  "data_file": "exampledata/nickel.sas",
+  "data_blob_sha": "c494d09f3ad638c71440278d406af55b29bce5fb",
+  "source_commit": "eeb704a9f5d859d318ea3eba9847c474b979e4fa",
+  "tier": "real_data",
+  "notes": "Case-cohort analysis with an explicitly constructed risk set (Barlow 1994), contrasting with the counting-process style of t005. The repo's nickel DATA step (inline datalines) is inlined; PROC MEANS, PROC FREQ (subcohort/nasal one-way + crosstab), the risk-set expansion DATA one (SET ... POINT= NOBS= inside a do-loop, 112 rows), and the stratified weighted PROC PHREG (model T*T(2)=Yr_Emp Exposure / weight Wt / strata Strat / covs(aggregate)) all run unchanged. PHREG converges with significant YR_EMP and EXPOSURE effects."
+}

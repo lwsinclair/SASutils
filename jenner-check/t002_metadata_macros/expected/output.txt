@@ -1,0 +1,68 @@
+                                                    List of datasets                                                    
+
+
+  Obs  LIBNAME      MEMNAME  MEMLABEL  TYPEMEM             CRDATE  NOBS  NVAR
+-----  -------  -----------  --------  -------  -----------------  ----  ----
+    1  WORK     CLASSX                 DATA     2096923429.620445    19     7
+    2  WORK     CLASSX_LONG            DATA     2096923429.623445    38     4
+
+                                                   List of variables                                                    
+
+
+  Obs  LIBNAME                       MEMNAME  MEMTYPE          NAME  TYPE  LENGTH  NPOS  VARNUM                           LABEL  FORMAT  INFORMAT
+-----  -------  ----------------------------  -------  ------------  ----  ------  ----  ------  ------------------------------  ------  --------
+    1  WORK     CLASSX                        DATA     NAME          char       0     .       1  Student Name
+    2  WORK     CLASSX                        DATA     SEX           char       0     .       2  Gender
+    3  WORK     CLASSX                        DATA     AGE           num        8     .       3  Age in years
+    4  WORK     CLASSX                        DATA     HEIGHT        num        8     .       4  Height in inches
+    5  WORK     CLASSX                        DATA     WEIGHT        num        8     .       5  Weight in pounds
+    6  WORK     CLASSX                        DATA     SSID          num        8     .       6  Subject id
+    7  WORK     CLASSX                        DATA     WEIGHT_KG     num        8     .       7  weight_kg
+    8  WORK     CLASSX_LONG                   DATA     EVENT_NO      num        3     .       1  event_no
+    9  WORK     CLASSX_LONG                   DATA     EVENT_NAME    char      20     .       2  event_name
+   10  WORK     CLASSX_LONG                   DATA     SSID          num        8     .       3  Subject id
+   11  WORK     CLASSX_LONG                   DATA     AGE_LONG      num        8     .       4  Age at a given event
+   12  WORK     LIB_VTABLE                    DATA     LIBNAME       char       8     .       1  Library Name
+   13  WORK     LIB_VTABLE                    DATA     MEMNAME       char      32     .       2  Member Name
+   14  WORK     LIB_VTABLE                    DATA     MEMLABEL      char     256     .       3  Dataset Label
+   15  WORK     LIB_VTABLE                    DATA     TYPEMEM       char       8     .       4  Dataset Type
+   16  WORK     LIB_VTABLE                    DATA     CRDATE        num        8     .       5  Date Created
+   17  WORK     LIB_VTABLE                    DATA     NOBS          num        8     .       6  Number of Observations
+   18  WORK     LIB_VTABLE                    DATA     NVAR          num        8     .       7  Number of Variables
+   19  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     LIBNAME       char       8     .       1  Library Name
+   20  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     MEMNAME       char      32     .       2  Member Name
+   21  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     MEMTYPE       char       8     .       3  Member Type
+   22  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     DBMS_MEMTYPE  char      32     .       4  DBMS Member Type
+   23  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     MEMLABEL      char     256     .       5  Dataset Label
+   24  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     TYPEMEM       char       8     .       6  Dataset Type
+   25  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     CRDATE        num        8     .       7  Date Created
+   26  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     MODATE        num        8     .       8  Date Modified
+   27  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     NOBS          num        8     .       9  Number of Observations
+   28  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     OBSLEN        num        8     .      10  Observation Length
+   29  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     NVAR          num        8     .      11  Number of Variables
+   30  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     PROTECT       char       3     .      12  Type of Password Protection
+   31  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     COMPRESS      char       8     .      13  Compression Routine
+   32  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     ENCRYPT       char       8     .      14  Encryption
+   33  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     NPAGE         num        8     .      15  Number of Pages
+   34  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     FILESIZE      num        8     .      16  Size of File
+   35  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     PCOMPRESS     num        8     .      17  Percent Compression
+   36  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     REUSE         char       3     .      18  Reuse Space
+   37  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     BUFSIZE       num        8     .      19  Bufsize
+   38  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     DELOBS        num        8     .      20  Deleted Observations
+   39  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     NLOBS         num        8     .      21  Number of Logical Observations
+   40  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     MAXVAR        num        8     .      22  Longest Variable Name
+   41  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     MAXLABEL      num        8     .      23  Longest Label
+   42  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     MAXGEN        num        8     .      24  Maximum Number of Generations
+   43  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     GEN           num        8     .      25  Generation Number
+   44  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     ATTR          char       3     .      26  Dataset Attributes
+   45  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     INDXTYPE      char       9     .      27  Type of Indexes
+   46  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     DATAREP       char      32     .      28  Data Representation
+   47  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     REQVECTOR     char      24     .      29  Requirements Vector
+   48  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     DATAREPNAME   char      32     .      30  Data Representation Name
+   49  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     ENCODING      char     256     .      31  Dataset Encoding
+   50  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     AUDIT         char       3     .      32  Audit Trail
+   51  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     AUDIT_BEFORE  char       3     .      33  Audit Before Image
+   52  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     AUDIT_ADMIN   char       3     .      34  Audit Admin Image
+   53  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     AUDIT_ERROR   char       3     .      35  Audit Error Image
+   54  WORK     _JENHELP_VIEW_SASHELP_VTABLE  DATA     AUDIT_DATA    char       3     .      36  Audit Data Image
+

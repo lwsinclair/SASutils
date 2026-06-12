@@ -1,0 +1,10 @@
+{
+  "bundle": "t002_metadata_macros",
+  "source_file": "10create_metadata.sas",
+  "source_blob_sha": "1dd361dd65ef9e91efaf10a01d34d2a685f0b36c",
+  "macro_library": "macros/create_lib_vdata.sas",
+  "macro_blob_sha": "41771e0aed4ba4f27f852b31794bb737ab874625",
+  "source_commit": "eeb704a9f5d859d318ea3eba9847c474b979e4fa",
+  "tier": "real_data",
+  "notes": "Exercises the repo's lib_vtable / lib_vcolumn metadata macros (from macros/create_lib_vdata.sas, inlined in autoexec) against the WORK library. Original reads a ./testdata library built by a prior pipeline step; here classx/classx_long are built directly in WORK. Macros harvest sashelp.vtable/vcolumn filtered to the library: lib_vtable 2 rows, lib_vcolumn 54 rows. Variable-level metadata correctly reflects the labels set in the DATA steps."
+}

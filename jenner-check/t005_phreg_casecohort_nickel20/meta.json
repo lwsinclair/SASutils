@@ -1,0 +1,10 @@
+{
+  "bundle": "t005_phreg_casecohort_nickel20",
+  "source_file": "101-nickel20.sas",
+  "source_blob_sha": "7006c8356111866ac932b1cc09566131e601b77e",
+  "data_file": "exampledata/nickel20.sas",
+  "data_blob_sha": "34fcc0adf1010b98b169dc5a5f4a131d4a9f1f89",
+  "source_commit": "eeb704a9f5d859d318ea3eba9847c474b979e4fa",
+  "tier": "real_data",
+  "notes": "Case-cohort survival analysis (South Wales nickel-worker cohort, 20% subcohort; Breslow & Day 1987). The repo's nickel20 DATA step (679 inline rows) is inlined; the counting-process construction (nickel1, 30 rows) and two PROC PHREG calls with covsandwich(aggregate), ties=breslow, offset=, and dfbeta OUTPUT run unchanged. PHREG converges and reports robust-variance parameter estimates and hazard ratios for logafe/yfe10/yfe100/logexp. The original's commented-out IML/risk-set section is omitted as in the source."
+}

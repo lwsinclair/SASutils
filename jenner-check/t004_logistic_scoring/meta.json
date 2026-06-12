@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_logistic_scoring",
+  "source_file": "20score_logistic.sas",
+  "source_blob_sha": "ef5ec0392a8e748c7d799d33c8c0e7871a149585",
+  "source_commit": "eeb704a9f5d859d318ea3eba9847c474b979e4fa",
+  "tier": "real_data",
+  "notes": "Logistic regression fit + scoring of a held-out validation set via PROC LOGISTIC's SCORE statement. Original uses sashelp.Bmt; a BMT-shaped sample (Group ALL/AML-Low/AML-High, survival time T, binary Status) is defined inline so the bundle runs standalone. The author's PROC LOGISTIC (CLASS Group; MODEL Status=Group / lackfit ctable pprob=0.5; SCORE data=validation out=score3) is unchanged. score3 (10 rows) carries predicted probability P_0 and classification per Group level. The original also demonstrates OUTMODEL/INMODEL, CODE=/%INCLUDE, and PLM item-store scoring; this bundle focuses on the SCORE-statement method."
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_create_testdata",
+  "source_file": "01create_testdata.sas",
+  "source_blob_sha": "1460d423ff4330364bd60934dc3822fc4569f901",
+  "source_commit": "eeb704a9f5d859d318ea3eba9847c474b979e4fa",
+  "tier": "real_data",
+  "notes": "Builds classx (from sashelp.class, adds ssid + weight_kg) and classx_long (do-loop with SELECT/WHEN expanding to 2 events/subject). Author moves results to a ./testdata library via PROC DATASETS COPY MOVE; here they stay in WORK so the bundle runs standalone. Output verified: classx 19 rows/7 cols, classx_long 38 rows/4 cols."
+}

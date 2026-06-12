@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-06-12T22:58:00Z",
+  "_captured_run_id": "r_019ebe0f9f667313b2bbc3bc9a9551b9",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote nickel20 (679 rows, 16 columns).",
+    "NOTE: Wrote nickel1 (30 rows, 19 columns).",
+    "NOTE: PROC PRINT completed: 12 observations printed, 8 variables",
+    "NOTE: PROC PHREG OUTEST dataset 'est' written with 4 observations."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

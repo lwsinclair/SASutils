@@ -1,0 +1,95 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: training
+Observations:  50
+Variables:     4
+
+Variables (in creation order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  ------
+  1  Group     Char    200          Group
+  2  T          Num      8          T
+  3  Status     Num      8          Status
+  4  id         Num      8          id
+
+-------------------------------------------------------------------------------
+
+                                     
+---------------------------  --------
+Number of Observations Read        50
+Number of Observations Used        50
+
+            Response Profile            
+   Probability modeled is Status='0'    
+
+Ordered Value  Status    Total Frequency
+-------------  --------  ---------------
+            1  0                      29
+            2  1                      21
+
+        Class Level Information         
+
+Class       Levels  Values              
+--------  --------  --------------------
+Group            3  ALL AML-High AML-Low
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+The LOGISTIC Procedure
+Response Variable: Status
+
+Criterion     Value
+---------  --------
+AIC          58.271
+-2 Log L     52.271
+SC           64.007
+
+            Analysis of Maximum Likelihood Estimates            
+
+Parameter  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------------  ---------------  ----------
+Intercept    2.6391          1.0351           6.5003      0.0108
+Group       -2.4384          1.1285           4.6690      0.0307
+Group       -3.6507          1.1884           9.4363      0.0021
+
+Hosmer and Lemeshow Goodness-of-Fit Test
+
+Chi-Square        DF  Pr > ChiSq
+----------  --------  ----------
+    2.0860         6      0.9116
+
+                     Odds Ratio Estimates                     
+
+Effect    Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+--------  --------------  -----------------  -----------------
+Group              0.087              0.010              0.797
+Group              0.026              0.003              0.267
+
+                                Classification Table
+
+ Prob    Prob              Correct                Incorrect                  Percentages
+Event   Level     Event   Non-Event    Event    Non-Event    Correct  Sensitivity  Specificity  False POS  False NEG
+-----   -----     -----   ---------    -----    ---------    -------  -----------  -----------  ---------  ---------
+0.580   0.500        25          11       10            4       72.0         86.2         52.4       28.6       26.7
+
+score3 using `score` statement
+
+
+  Obs     GROUP     T  STATUS  ID  F_0           P_0
+-----  --------  ----  ------  --  ---  ------------
+    1  ALL       2081       0   1  0            0.55
+    2  ALL       1377       0   6  0            0.55
+    3  ALL       1111       0  11  0            0.55
+    4  ALL        383       1  16  0            0.55
+    5  AML-Low   2569       0  21  0    0.9333333333
+    6  AML-Low   1829       0  26  0    0.9333333333
+    7  AML-Low    860       0  31  0    0.9333333333
+    8  AML-High  2640       0  36  0    0.2666666667
+    9  AML-High   466       1  41  0    0.2666666667
+   10  AML-High   107       1  46  0    0.2666666667
+
